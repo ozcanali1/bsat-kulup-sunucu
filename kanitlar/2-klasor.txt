@@ -1,0 +1,2 @@
+drwxrwxr-x 2 aliozcan kulup 4096 Dec 14 15:46 /srv/kulup
+kulup:x:1001:aliozcan
