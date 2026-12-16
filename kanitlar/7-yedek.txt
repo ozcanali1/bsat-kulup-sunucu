@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 aliozcan aliozcan 463 Dec 16 22:20 kulup-2026-12-16.tar.gz
+srv/kulup/
+srv/kulup/index.html
