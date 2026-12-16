@@ -1,0 +1,10 @@
+Dec 16 22:14:59 alizcn systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 16 22:14:59 alizcn systemd[1]: nginx.service: Deactivated successfully.
+Dec 16 22:14:59 alizcn systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 16 22:14:59 alizcn systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 16 22:14:59 alizcn systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+::1 - - [16/Dec/2026:22:05:41 +0300] "GET / HTTP/1.1" 200 417 "-" "curl/8.18.0"
+::1 - - [16/Dec/2026:22:05:57 +0300] "GET / HTTP/1.1" 200 316 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+::1 - - [16/Dec/2026:22:12:29 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
+::1 - - [16/Dec/2026:22:12:41 +0300] "GET / HTTP/1.1" 200 316 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+::1 - - [16/Dec/2026:22:13:37 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
